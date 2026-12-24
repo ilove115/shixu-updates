@@ -1,7 +1,7 @@
 {
-  "version": "1.0.1",
-  "versionCode": 3,
-  "releaseNotes": "新增应用内更新下载、SHA-256 校验和安装权限引导，供内部测试。",
-  "apkUrl": "https://github.com/ilove115/shixu-updates/releases/download/v1.0.1/app-debug.apk",
-  "sha256": "17E8DAF27F4F914F153D0B89B3C98DAAB45A5B91FEA06C615EB0E1A746A39CA4"
+  "version": "1.0.2",
+  "versionCode": 4,
+  "releaseNotes": "优化全局页面切换、启动画面、弹窗与侧边抽屉动画；新增按钮、课程卡片和导航交互反馈；优化保存成功、失败及操作提示动画。",
+  "apkUrl": "https://github.com/ilove115/shixu-updates/releases/download/v1.0.2/app-debug.apk",
+  "sha256": "这里填写新APK的SHA256"
 }
