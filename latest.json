@@ -4,5 +4,5 @@
   "versionCode": 5,
   "releaseNotes": "优化全局页面切换、启动画面、弹窗与侧边抽屉动画；优化按钮、课程卡片和底部导航交互反馈；调整底部四栏导航结构，优化页面布局与视觉体验；课程提醒新增系统默认通知提示音，保留原有振动行为。",
   "apkUrl": "https://github.com/ilove115/shixu-updates/releases/download/v1.0.3/app-debug.apk",
-  "sha256": "026C518D56C9CBF7E641F1E3A98078105529D1E17E7FE1D9AE43277FF1860A80"
+  "sha256": "CA4E42EABDEAC38E7655F16FAB8255010EDA32097C73E3ADA79692C962615919"
 }
