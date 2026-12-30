@@ -1,7 +1,7 @@
 {
-  "version": "1.2.0",
-  "versionCode": 11,
-  "releaseNotes": "全新 App 图标与 3D 角色启动动画，启动动画跟随外观主题自动切换；启动画面配色统一、双帧动画完整播放；优化页面切换、列表滚动与弹窗动画，整体操作更顺滑；课程表页面顶栏改为全屏透出并换成磨砂玻璃按钮；修复课程表页面左上角菜单按钮偶发闪屏；账号快捷填入支持全部校园子域名，进入登录页后自动预填账号密码，只需输入验证码。",
-  "apkUrl": "https://github.com/ilove115/shixu-updates/releases/download/v1.2.0/app-debug.apk",
-  "sha256": "4527227ECF27064C530F955ED6FE4D1E7DBF7A892E9C10C685E061D73871E2D3"
+  "version": "1.2.4",
+  "versionCode": 15,
+  "releaseNotes": "已保存账号后，自动导入、检查课表更新、课表异动检查全部改为透明隐形窗口运行：页面不上屏、不接管触摸，全程只看到 App 自己的界面，除首次登录外看不到任何教务页面；重做首次打开 App 的免责声明弹窗与上课提醒权限引导弹窗，改为玻璃流光风格、图标浮起动效与渐变主按钮，浅色主题同步适配。",
+  "apkUrl": "https://github.com/ilove115/shixu-updates/releases/download/v1.2.4/app-debug.apk",
+  "sha256": "F5B3BC442E034F6A3CE7059355956EED6F418A68B62289B57517E2DDC3C7A014"
 }
