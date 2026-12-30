@@ -1,7 +1,2 @@
-{
-  "version": "1.2.4",
-  "versionCode": 15,
-  "releaseNotes": "已保存账号后，自动导入、检查课表更新、课表异动检查全部改为透明隐形窗口运行：页面不上屏、不接管触摸，全程只看到 App 自己的界面，除首次登录外看不到任何教务页面；重做首次打开 App 的免责声明弹窗与上课提醒权限引导弹窗，改为玻璃流光风格、图标浮起动效与渐变主按钮，浅色主题同步适配。",
-  "apkUrl": "https://github.com/ilove115/shixu-updates/releases/download/v1.2.4/app-debug.apk",
-  "sha256": "F5B3BC442E034F6A3CE7059355956EED6F418A68B62289B57517E2DDC3C7A014"
-}
+{ "version": "1.2.7", "versionCode": 18, "releaseNotes": "移除收件列表式的快递中心（不再读取短信与通知）；校园新增「取件身份码」：淘宝 ⇄ 拼多多 分段一滑切换、左右滑动切平台，拼多多身份码在应用内直接打开，淘宝/菜鸟/丰巢 从「全部平台码」一键直达各自取码页；页面为磨砂玻璃风格，未伪造任何条码。", "apkUrl": "https://github.com/ilove115/shixu-updates/releases/download/v1.2.7/app-debug.apk", "sha256": "EC24B02742D63144D562E0AACCB7758834D023C4D1B2AF64779A7DF7E9771995" 
+} 
