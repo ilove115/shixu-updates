@@ -1,8 +1,8 @@
 {
-  "version": "1.2.13",
-  "versionCode": 24,
-  "releaseNotes": "修好更新检查：兼容 url/notes 写法的 latest.json，GitHub 连不上时自动走 jsDelivr 镜像；身份码登录改竖屏，新增使用人数确认弹窗",
-  "apkUrl": "https://github.com/ilove115/shixu-updates/releases/download/v1.2.13/app-debug.apk",
-  "sha256": "73D3CCFD8E1840C903574A8C1E93A01A76A35FA8B559AE128F40FC1B4A3EAC89",
-  "size": 94733935
+  "version": "1.2.19",
+  "versionCode": 30,
+  "releaseNotes": "身份码页改成磨砂玻璃：页面不再铺白底、露出 App 原来背景；码贴玻璃卡上；淘宝页与拼多多页各自文案分离。",
+  "apkUrl": "https://github.com/ilove115/shixu-updates/releases/download/v1.2.19/app-debug.apk",
+  "sha256": "D37D71E2F47C9742933DAB2C916882E5A82504C6A6579664F15DE86175E3F9DC",
+  "size": 94966406
 }
