@@ -1,8 +1,8 @@
 {
-  "version": "1.2.12",
-  "versionCode": 23,
-  "url": "https://github.com/ilove115/shixu-updates/releases/download/v1.2.12/app-debug.apk",
-  "sha256": "766A47D257A0845B7F29A4C35DC9DC5C21A73EE1E89DFC17D7950CA97C151D16",
-  "size": 94733519,
-  "notes": "一键导出周课表，测算两人当周有空时间，3D模型招募，优化身份码；新增使用人数确认弹窗与开发页人数显示"
+  "version": "1.2.13",
+  "versionCode": 24,
+  "releaseNotes": "修好更新检查：兼容 url/notes 写法的 latest.json，GitHub 连不上时自动走 jsDelivr 镜像；身份码登录改竖屏，新增使用人数确认弹窗",
+  "apkUrl": "https://github.com/ilove115/shixu-updates/releases/download/v1.2.13/app-debug.apk",
+  "sha256": "73D3CCFD8E1840C903574A8C1E93A01A76A35FA8B559AE128F40FC1B4A3EAC89",
+  "size": 94733935
 }
