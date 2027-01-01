@@ -1,8 +1,9 @@
 {
-  "version": "1.2.19",
-  "versionCode": 30,
-  "releaseNotes": "身份码页改成磨砂玻璃：页面不再铺白底、露出 App 原来背景；码贴玻璃卡上；淘宝页与拼多多页各自文案分离。",
-  "apkUrl": "https://github.com/ilove115/shixu-updates/releases/download/v1.2.19/app-debug.apk",
-  "sha256": "D37D71E2F47C9742933DAB2C916882E5A82504C6A6579664F15DE86175E3F9DC",
-  "size": 94966406
+  "version": "1.3.0",
+  "versionCode": 59,
+  "releaseNotes": "更新改成优先走蒲公英安装页：设置里点「去安装页更新（推荐）」会在浏览器打开安装页，一点就装，国内速度比 GitHub 直链稳；直链下载仍留作备选。另外课表首页顶部空位收紧（原来把状态栏高度算了两遍，顶栏和欢迎卡之间空出约 54px，现在只留 14px），其他页面没动。使用确认仍是强制一步：只有「确定」，不点进不去，一台手机只确认一次、只上报一次，以后更新不会再问。",
+  "installUrl": "https://www.pgyer.com/shixu-android-g",
+  "apkUrl": "https://github.com/ilove115/shixu-updates/releases/download/v1.3.0/app-debug.apk",
+  "sha256": "4D1AF90B87D138439898AD9D6E91032D25F9F1697682EC6C22674BE0C12F998E",
+  "size": 96612007
 }
