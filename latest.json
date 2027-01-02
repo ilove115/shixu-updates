@@ -1,9 +1,9 @@
 {
-  "version": "1.3.0",
-  "versionCode": 59,
-  "releaseNotes": "更新改成优先走蒲公英安装页：设置里点「去安装页更新（推荐）」会在浏览器打开安装页，一点就装，国内速度比 GitHub 直链稳；直链下载仍留作备选。另外课表首页顶部空位收紧（原来把状态栏高度算了两遍，顶栏和欢迎卡之间空出约 54px，现在只留 14px），其他页面没动。使用确认仍是强制一步：只有「确定」，不点进不去，一台手机只确认一次、只上报一次，以后更新不会再问。",
+  "version": "1.3.1",
+  "versionCode": 60,
+  "releaseNotes": "1.3.1：①移除 e洁洗衣入口（先撤掉，后续再单独做）。②「我的」页间距收紧，赞赏码卡与「应用更新」不再隔一大块空白。③平台页图标行随入口数量自动排布。④修掉扫码/网盘登录这类原生页按返回会把平台页也退回课表的问题。⑤体积再降到 62.1MB。",
   "installUrl": "https://www.pgyer.com/shixu-android-g",
-  "apkUrl": "https://github.com/ilove115/shixu-updates/releases/download/v1.3.0/app-debug.apk",
-  "sha256": "4D1AF90B87D138439898AD9D6E91032D25F9F1697682EC6C22674BE0C12F998E",
-  "size": 96612007
+  "apkUrl": "https://github.com/ilove115/shixu-updates/releases/download/v1.3.1/app-debug.apk",
+  "sha256": "365C80DDCE9AFEF44CECE53BA25037CE117C276DBB4730CC7F337E837CEC3FE9",
+  "size": 65112229
 }
